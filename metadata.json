@@ -1,0 +1,6 @@
+{
+  "name": "Inovicer",
+  "description": "A customizable invoice generator and customer utility billing management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
